@@ -1,0 +1,6 @@
+# configured for docker-stacks (roux-lab5)
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
